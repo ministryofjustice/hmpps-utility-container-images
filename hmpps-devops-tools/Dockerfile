@@ -1,7 +1,7 @@
 FROM python:3-slim-trixie
 
 ENV \
-  HELM_VERSION=4.3.2 \
+  HELM_VERSION=4.3.3 \
   KUBECTL_VERSION=1.37.3
 
 RUN apt-get clean && apt-get update && apt-get upgrade -y \
