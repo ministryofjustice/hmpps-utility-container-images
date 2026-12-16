@@ -23,7 +23,6 @@ jobs:
           - hmpps-mysql-tools
           - hmpps-postgres-tools
           - hmpps-wiremock
-          - hmpps-localstack
           - hmpps-clamav
           - hmpps-python-deps
     permissions:
